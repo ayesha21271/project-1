@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:lavender;
+}
+body{
+    border: 7px solid #1d1d3e;
+    size: 100vh;
+    /* justify-content: center; */
+}
+.nav{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    margin-top: 50px;
+    
+}
+.image{
+    background-image:url(./adul\ kalam.webp);
+    height: 400px;
+    width: 350px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 200px 200px;
+    display: flex;
+    justify-content: center;
+}
+.about{
+    margin-top: 20%;
+    padding-left: 40px;
+}
+.about p{
+    justify-content: end;
+    display: flex;
+    font-weight: bold;
+    font-size: 20px;
+}
+h1{
+    color: #1d1d3e;
+    font-size: 50px;
+}
+.para{
+    padding-bottom: 20px;
+}
+.text{
+    margin: 70px;
+    padding-bottom: 10px;
+    line-height: 25px;
+    text-align: start;
+}
+.text h1{
+    padding-bottom: 30px;
+    color: black;
+    margin-top: 50px;
+}
+.main{
+    display: flex;
+    justify-content: end;
+    padding: 30px;
+}
+.text h2{
+    padding-bottom: 20px;
+}
